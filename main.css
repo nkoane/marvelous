@@ -6,7 +6,7 @@ body {
     background-color: #fff;
     color: #000;
     margin: 0;
-    overflow-y: hidden;
+    /*overflow-y: hidden;*/
 }
 div.container {
     scroll-snap-align: start;
@@ -15,6 +15,7 @@ div.container {
     height: calc(100vh - 1rem);
     border-bottom: 1rem solid black;
 }
+
 main {
     margin: 0 auto;
     padding-top: 195px;
@@ -26,6 +27,12 @@ main {
     img {
         display: block;
     }
+}
+div.container {
+    display: none;
+}
+div.container:has(main:target) {
+    display: block;
 }
 
 section#logo {
