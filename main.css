@@ -36,9 +36,27 @@ section#logo {
     }
 }
 
+@keyframes fadeInOut {
+    0%,
+    100% {
+        background-color: #ddd;
+    }
+
+    50% {
+        background-color: #333;
+    }
+}
 section#foto {
     width: 348px;
     min-height: 500px;
+    a {
+        background-color: #ddd;
+        display: block;
+        animation: fadeInOut 2s infinite;
+    }
+    img.hide {
+        visibility: hidden;
+    }
 }
 
 section#content {

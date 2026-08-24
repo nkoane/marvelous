@@ -1,21 +1,41 @@
 const foto = document.querySelector("section#foto a img");
 const nomoro = document.querySelector("section#content h1.number");
-const foto1 = "fotos/01.jpg";
-const foto2 = "fotos/02.jpg";
-const foto3 = "fotos/03.jpg";
+const copyright = document.querySelector("section#content p.copyright");
+const data = [
+  {
+    number: 73,
+    copyright: "Chaka Khan",
+    image: "fotos/01.jpg",
+  },
+  {
+    number: 27,
+    copyright: "Diana Ross",
+    image: "fotos/02.jpg",
+  },
+  {
+    number: 49,
+    copyright: "Aretha Franklin",
+    image: "fotos/03.jpg",
+  },
+];
+let currentIndex = 0;
+
+// add event to remove hide when image has loaded
+foto.addEventListener("load", (ev) => {
+  foto.classList.remove("hide");
+});
+
+function changeItUp(item) {
+  foto.classList.add("hide");
+  nomoro.textContent = `#${item.number}`;
+  copyright.innerHTML = `&copy; ${item.copyright}`;
+  foto.src = item.image;
+}
 
 foto.addEventListener("click", (ev) => {
-  // parse url get the path only, trim the first slash
-  const path = new URL(foto.src).pathname.substring(1);
-  if (path == foto1) {
-    foto.src = foto2;
-    nomoro.innerHTML = `#27`;
-  } else if (path == foto2) {
-    nomoro.innerHTML = `#49`;
-    foto.src = foto3;
-  } else {
-    foto.src = foto1;
-    nomoro.innerHTML = `#73`;
+  currentIndex = currentIndex + 1;
+  if (currentIndex == data.length) {
+    currentIndex = 0;
   }
-  console.log(foto.src, Math.random());
+  changeItUp(data[currentIndex]);
 });
