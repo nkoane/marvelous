@@ -1,0 +1,73 @@
+body {
+    background-color: #fff;
+    color: #000;
+    margin: 0;
+}
+main#root {
+    margin: 195px auto 0 auto;
+    display: grid;
+    grid-template-columns: 130px 348px 253px;
+    width: 805px;
+    column-gap: 36px;
+
+    img {
+        display: block;
+    }
+}
+
+section#logo {
+    width: 130px;
+    border-right: 1px dashed #ccc;
+    img {
+        margin-top: 224px;
+    }
+}
+
+section#foto {
+    width: 348px;
+    min-height: 500px;
+}
+
+section#content {
+    width: 253px;
+    display: flex;
+    flex-direction: column;
+    div {
+        flex-grow: 1;
+        margin-top: 176px;
+    }
+    h1 {
+        margin: 0;
+        color: #e5e5e5;
+        font-weight: 100;
+        font-family: Georgia, "Times New Roman", Times, serif;
+        margin-bottom: 1rem;
+    }
+
+    blockquote {
+        margin: 0;
+        font-size: 1.25rem;
+        line-height: 1.8rem;
+        margin-bottom: 1rem;
+        color: black;
+        span {
+            font-size: 2rem;
+        }
+    }
+
+    p {
+        margin: 0;
+    }
+    p.author {
+        color: #d5d5d5;
+    }
+    p.year {
+        color: #e5e5e5;
+    }
+
+    p.copyright {
+        bottom: 0;
+        font-family: Helvetica, Arial, sans-serif;
+        color: #eaeaea;
+    }
+}
