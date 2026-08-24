@@ -2,9 +2,15 @@ body {
     background-color: #fff;
     color: #000;
     margin: 0;
+    overflow-y: hidden;
 }
-main#root {
-    margin: 195px auto 0 auto;
+div.container {
+    width: 100vw;
+    height: 100vh;
+}
+main {
+    margin: 0 auto;
+    padding-top: 195px;
     display: grid;
     grid-template-columns: 130px 348px 253px;
     width: 805px;
